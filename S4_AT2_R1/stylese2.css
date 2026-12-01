@@ -1,0 +1,25 @@
+body {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+}
+
+h1 {
+    color: #00d4ff;
+    text-align: center;
+}
+
+
+
+footer {
+    text-align: center;
+}
+
+.botao {
+    color: #000;
+    background-color: #00d4ff;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
