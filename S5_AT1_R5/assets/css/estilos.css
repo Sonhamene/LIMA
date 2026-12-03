@@ -1,0 +1,343 @@
+/* Arena Pro Sports
+   Escolhi azul e preto para combinar com a identidade da loja.
+   Também usei um fundo azul claro para deixar a página mais agradável. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', Arial, sans-serif; /* Define a fonte principal do site */
+    line-height: 1.6;
+    color: #111111;
+    background-color: #eef6fc; /* Fundo azul claro */
+}
+
+h1, h2, h3 {
+    color: #0b3d6e;
+}
+
+h2 {
+    margin-bottom: 10px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #1f6fb2;
+}
+
+h3 {
+    margin: 25px 0 10px;
+}
+
+/* Menu de navegação */
+.navbar {
+    background-color: #000000;
+    position: sticky; /* Mantém o menu visível ao rolar a página */
+    top: 0;
+    z-index: 10;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+.menu li {
+    position: relative;
+}
+
+.menu a {
+    display: block;
+    padding: 12px 20px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.menu a:hover {
+    background-color: #1f6fb2;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 200px;
+    list-style: none;
+    background-color: #0b3d6e;
+}
+
+.dropdown:hover .submenu,
+.dropdown:focus-within .submenu {
+    display: block;
+}
+
+/* Parte inicial da página */
+#cabecalho-principal {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(#0b3d6e, #1f6fb2);
+    color: #ffffff;
+}
+
+#cabecalho-principal h1 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+/* Organização do conteúdo */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto; /* Deixa o conteúdo centralizado */
+}
+
+section {
+    background-color: #ffffff;
+    margin: 30px 0; /* Cria espaço entre as seções */
+    padding: 25px;
+    border: 1px solid #b8d4ea;
+    border-radius: 6px;
+    scroll-margin-top: 60px;
+}
+
+/* Listas de categorias e ranking */
+.lista-categorias,
+.lista-ranking {
+    padding-left: 25px;
+}
+
+.sublista-categorias {
+    list-style-type: circle;
+    padding-left: 25px;
+    margin-bottom: 10px;
+}
+
+.lista-ranking li {
+    margin-bottom: 5px;
+}
+
+.glossario-tecnico dt {
+    margin-top: 12px;
+    color: #1f6fb2;
+}
+
+.glossario-tecnico dd {
+    margin-left: 20px;
+}
+
+/* Tabelas e informações dos produtos */
+.tabela-responsiva {
+    overflow-x: auto; /* Permite rolar a tabela em telas menores */
+    margin-top: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #9dbfdc;
+    text-align: left;
+}
+
+th {
+    background-color: #0b3d6e;
+    color: #ffffff;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f3f9fe; /* Alterna a cor das linhas para facilitar a leitura */
+}
+
+.tabela-produtos {
+    min-width: 700px;
+}
+
+.tabela-suprimentos-pai {
+    min-width: 750px;
+}
+
+.celula-categoria {
+    background-color: #d4e8f8;
+    text-align: center;
+}
+
+.preco,
+.custo {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.preco-venda {
+    text-align: center;
+}
+
+/* Cores para identificar a situação do estoque */
+.status {
+    text-align: center;
+}
+
+.status-disponivel {
+    color: #0b3d6e;
+}
+
+.status-ultimas {
+    color: #1f6fb2;
+}
+
+.status-esgotado {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+tfoot td {
+    background-color: #d4e8f8;
+    text-align: center;
+}
+
+/* Tabela de fornecedores dentro da tabela principal */
+.tabela-fornecedores-filha {
+    font-size: 14px;
+    background-color: #ffffff;
+}
+
+.tabela-fornecedores-filha th {
+    background-color: #1f6fb2;
+}
+
+.custo-principal {
+    background-color: #d4e8f8;
+}
+
+/* Formulário para cadastro */
+.formulario-cadastro {
+    max-width: 700px;
+    margin: 20px auto 0;
+}
+
+.grupo-campos {
+    border: 1px solid #1f6fb2;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+legend {
+    padding: 0 8px;
+    font-weight: bold;
+    color: #0b3d6e;
+}
+
+.campo-form {
+    margin-bottom: 12px;
+}
+
+.campo-form > label,
+.rotulo {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.linha-dupla {
+    display: flex;
+    gap: 15px;
+}
+
+.linha-dupla .campo-form {
+    flex: 1;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #8aaecb;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #1f6fb2; /* Destaca o campo que está sendo preenchido */
+}
+
+.opcao-inline {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+.acoes-formulario {
+    text-align: right;
+}
+
+button {
+    padding: 10px 20px;
+    margin-left: 8px;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-enviar {
+    background-color: #0b3d6e;
+    color: #ffffff;
+}
+
+.btn-enviar:hover {
+    background-color: #000000;
+}
+
+.btn-limpar {
+    background-color: #d4e8f8;
+    color: #000000;
+}
+
+.btn-limpar:hover {
+    background-color: #b8d4ea;
+}
+
+/* Rodapé da página */
+#rodape-principal {
+    text-align: center;
+    padding: 20px;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+/* Ajustes para telas menores, como celulares */
+@media (max-width: 600px) {
+    #cabecalho-principal h1 {
+        font-size: 22px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    .linha-dupla {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .opcao-inline {
+        display: block;
+    }
+}
